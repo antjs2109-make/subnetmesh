@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "failure": null,
+  "steps": [
+    "01 landing console loaded (4 scenarios, sample chips, simulator badge)",
+    "02 network view shows 8 subnets / 24 modeled miners",
+    "03 calm run: 4 steps, 4 ACCEPTED, 4/4 verified, ledger appended",
+    "04 adversarial run: SN64 poisoned primary REPLACED, outlier flagged, adopted claims clean",
+    "05 provenance ledger: 8 hash-chained records, verify button -> Chain valid",
+    "06 network view after runs: SN64 trust 0.35, outlier count 1",
+    "07 verification toggle off -> NO_VERIFY on all steps",
+    "08 reset clears result, ledger and runtime state",
+    "09 mobile viewport screenshot"
+  ],
+  "console_errors": [],
+  "page_errors": [],
+  "screenshots": [
+    "01-landing.png",
+    "02-network-initial.png",
+    "03-calm-run.png",
+    "04-adversarial-run.png",
+    "05-provenance-ledger.png",
+    "06-network-after.png",
+    "07-mobile.png"
+  ],
+  "base_url": "http://127.0.0.1:49331"
+}

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SubnetMesh — Bittensor multi-subnet agent router</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div>
+          <h1>SubnetMesh</h1>
+          <p>Bittensor multi-subnet agent router · cross-verifier</p>
+        </div>
+      </div>
+      <div class="status-group">
+        <span class="pill pill-sim" id="mode-badge">Simulator mode</span>
+        <span class="pill pill-mono" id="ledger-head-pill">ledger head —</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <aside class="control-panel">
+        <section class="field">
+          <label for="task-input">Agent task</label>
+          <textarea id="task-input" rows="4" maxlength="800" placeholder="Describe the task for the agent router…">Research the latest Bittensor inference subnet costs and summarize them in a one-page procurement brief.</textarea>
+          <div class="chips" id="sample-tasks"></div>
+        </section>
+
+        <section class="grid-2">
+          <div class="field">
+            <label for="scenario-select">Network scenario</label>
+            <select id="scenario-select"></select>
+          </div>
+          <div class="field">
+            <label for="seed-input">Seed</label>
+            <input id="seed-input" type="number" min="0" max="1000000" value="7">
+          </div>
+        </section>
+        <p class="hint" id="scenario-desc"></p>
+
+        <section class="field">
+          <div class="field-head">
+            <label>Routing policy weights</label>
+            <span class="hint-inline">quality · reliability(0.15) · latency · cost</span>
+          </div>
+          <div class="slider-row">
+            <span>Quality</span>
+            <input id="w-quality" type="range" min="0" max="1" step="0.05" value="0.50">
+            <output id="w-quality-out">0.50</output>
+          </div>
+          <div class="slider-row">
+            <span>Latency</span>
+            <input id="w-latency" type="range" min="0" max="1" step="0.05" value="0.25">
+            <output id="w-latency-out">0.25</output>
+          </div>
+          <div class="slider-row">
+            <span>Cost</span>
+            <input id="w-cost" type="range" min="0" max="1" step="0.05" value="0.25">
+            <output id="w-cost-out">0.25</output>
+          </div>
+        </section>
+
+        <section class="field">
+          <label class="switch">
+            <input id="verify-toggle" type="checkbox" checked>
+            <span>Cross-subnet verification (quorum 2, tie-break escalation)</span>
+          </label>
+        </section>
+
+        <button id="run-btn" class="primary" type="button">
+          <span class="btn-label">Run agent task</span>
+        </button>
+        <button id="reset-btn" class="ghost" type="button">Reset runtime &amp; ledger</button>
+        <p class="error-banner" id="error-banner" hidden></p>
+      </aside>
+
+      <section class="content">
+        <nav class="tabs" role="tablist">
+          <button class="tab active" data-tab="run" role="tab">Run</button>
+          <button class="tab" data-tab="ledger" role="tab">Provenance ledger</button>
+          <button class="tab" data-tab="network" role="tab">Network</button>
+        </nav>
+
+        <div class="tab-panel" id="tab-run">
+          <div class="empty-state" id="empty-state">
+            <div class="empty-orb"></div>
+            <h2>Plan → route → verify → prove</h2>
+            <p>Pick a scenario and press <strong>Run agent task</strong>. The router ranks (subnet, miner) pairs by quality, reliability, latency and cost, falls back when a subnet fails, cross-checks each answer on independent subnets, and writes every step to a hash-chained provenance ledger.</p>
+          </div>
+          <div id="result-root" hidden></div>
+        </div>
+
+        <div class="tab-panel" id="tab-ledger" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Hash-chained provenance ledger</h2>
+              <p class="hint">Each record commits to the previous record's hash. Editing, reordering or deleting a record breaks the chain.</p>
+            </div>
+            <button id="verify-btn" class="secondary" type="button">Verify chain</button>
+          </div>
+          <div id="chain-banner" class="banner"></div>
+          <div id="ledger-list" class="ledger-list"></div>
+        </div>
+
+        <div class="tab-panel" id="tab-network" hidden>
+          <div class="panel-head">
+            <div>
+              <h2>Modeled subnet network</h2>
+              <p class="hint">8 Bittensor subnets · 24 modeled miners. Trust, circuit-breaker state and EWMA reliability update as tasks run.</p>
+            </div>
+          </div>
+          <div id="network-grid" class="network-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Offline deterministic simulator — no live Bittensor RPC, wallet, TAO or external API calls are made.</span>
+      <span id="footer-version">SubnetMesh</span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

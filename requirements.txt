@@ -1,0 +1,11 @@
+# Runtime (web console API)
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+
+# Dev / verification (pytest, mypy, ruff, Playwright E2E, TestClient)
+pytest>=8
+httpx>=0.27
+mypy>=1.10
+ruff>=0.5
+playwright>=1.40
