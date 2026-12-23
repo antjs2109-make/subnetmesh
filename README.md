@@ -7,7 +7,8 @@ python3 -m pytest -q
 ```
 
 > **공모전** 2026 Bittensor Global Hackathon (Federation × HackQuest) · **트랙 3 Build with Subnets** — Multi-subnet products / Bittensor AI agents
-> **마감** 2027-01-13(수) 00:59 KST · **상금 풀** $17,000 (트랙 3: $3,000, 1위 $1,500) · **요건** 오픈소스 repo + 동작 프로토타입 + 데모 영상 + 짧은 피치 (트랙 3은 테스트넷 NetUID 불필요)
+> **마감** **2027-01-20(수) 00:59 KST** (Jan 19, 2027 11:59 PM UTC+8; 2026-12-24 재확인 — 당초 Jan 12에서 연장) · **상금 풀** $17,000 (트랙 3: $3,000, 1위 $1,500) · **요건** 오픈소스 repo + 동작 프로토타입 + 데모 영상 + 짧은 피치 (트랙 3은 테스트넷 NetUID 불필요)
+> **2026-12-24 재확인**: 등록 **727+** (12-13 407+ → 727+) · 제출 마감 2027-01-20 00:59 KST · 체크포인트 #2 Working Prototype **Dec 25 15:59 UTC = 2026-12-26 00:59 KST**까지 · Phase 4 Testing/Iteration Jan 3 16:00–Jan 18 15:59 UTC · 수상 발표 Jan 23 15:59 UTC = **01-24 00:59 KST** · 트랙 3 다중 서브넷 통합 보너스 최대 +10(2개 +3/3개 +6/4개 +8/5개 이상 +10) · 심사·상금·자격 변동 없음
 > **상태** 외부 RPC·지갑·TAO·API 키 없이 100% 오프라인으로 `pytest 108 passed` · `mypy 0` · `ruff 0` · `Playwright E2E 9 steps / 0 errors`가 재현되는 상태다.
 
 SubnetMesh는 하나의 작업을 `search → reason → verify → generate`(필요 시 `score`) 단계로 쪼개고, **8개 Bittensor 서브넷(24개 모델링 마이너)** 위에서 지연·비용·신뢰도·품질 점수로 동적으로 라우팅하며, **서로 다른 서브넷의 교차 검증(합의·이상치 격리)**과 **해시 체인 provenance ledger**로 모든 판단 근거를 남기는 풀스택 웹앱 + CLI다.
@@ -169,6 +170,6 @@ bittensor-subnet-agent/
 
 - SubnetMesh는 해커톤 기간(2026-12)에 새 저장소로 작성됐다. 이전 해커톤 수상작 코드나 외부 프로젝트 코드를 포함하지 않는다. 같은 기간 탐색한 별도 도구(서브넷 메커니즘 감사 CLI `taoscope`)는 이 저장소와 무관하며 코드를 재사용하지 않았다.
 - AI 도구: 구현·문서·테스트 작성에 AI 어시스턴트를 사용했다.
-- 라이선스: MIT (`LICENSE`). GitHub 공개 푸시·HackQuest 제출·데모 영상 녹화는 저장소 소유자(문규님) 승인 후 진행한다.
+- 라이선스: MIT (`LICENSE`). GitHub 공개 푸시·HackQuest 제출·데모 영상 녹화는 저장소 소유자 승인 후 진행한다.
 
 제출용 영문 문서는 [`docs/SUBMISSION.md`](docs/SUBMISSION.md), 상세 벤치마크 표는 [`reports/bench.md`](reports/bench.md)를 참고.
