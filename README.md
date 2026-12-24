@@ -1,5 +1,7 @@
 # SubnetMesh — Bittensor 멀티 서브넷 AI 에이전트 라우터·검증기
 
+> 📄 최종 제출팩 [`docs/SUBMISSION_FINAL.md`](docs/SUBMISSION_FINAL.md) · 아키텍처 [`docs/architecture.png`](docs/architecture.png) ([SVG](docs/architecture.svg)) · 게이트 로그 [`docs/VERIFY-20261225.txt`](docs/VERIFY-20261225.txt)
+
 ```bash
 python3 -m subnetmesh demo
 python3 -m subnetmesh serve --port 8000

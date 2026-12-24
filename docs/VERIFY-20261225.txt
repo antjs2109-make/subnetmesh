@@ -1,0 +1,23 @@
+SubnetMesh (2026 Bittensor Global Hackathon — gl-bittensor-global-2027) — local gate re-run (2026-12-25 06:30 KST)
+Repository: work/bittensor-subnet-agent/ · HEAD 46c575f + docs commit (SUBMISSION_FINAL · architecture · VERIFY) · remote: none · working tree clean after commit
+Event: 2026 Bittensor Global Hackathon (Federation × HackQuest) · Track 3 Build with Subnets · deadline 2027-01-20 00:59 KST (Jan 19, 2027 11:59PM UTC+8; extended from Jan 12)
+Official page re-checked 2026-12-25 (logged out): $17,000 pool · Track 3 $3,000 · 800+ participants · 18+ · 1–5 members · worldwide · pre-existing allowed with disclosure
+
+$ PLAYWRIGHT_LD_LIBRARY_PATH=… bash scripts/verify_all.sh
+== 1/8 pytest ==  108 passed (1 warning)
+== 2/8 mypy ==  Success: no issues found in 25 source files
+== 3/8 ruff ==  All checks passed!
+== 4/8 release bundle ==  dist/ + MANIFEST.sha256 + bundle smoke OK
+== 5/8 benchmark (15 seeds) ==  poisoned-primary detection 100.0% of 60 · fabricated adoption 0.0% · false replacement 0.0% · outage completion 100.0%
+== 6/8 demo CLI ==  calm → adversarial (REPLACED) → outage · Provenance ledger: 12 records, valid=True, head d626d538…
+== 7/8 secret scan ==  scanned 44 files, 15 patterns — findings: 0
+== 8/8 playwright e2e ==  status PASS · 9 steps · console_errors 0 · page_errors 0 · screenshots 7
+ALL VERIFICATION STEPS PASSED
+
+$ PII regex scan (phone / RRN / birthdate / non-public email / home path / abs path)
+0 findings  (scripts/scan_secrets.py own regex pattern allowlisted — scanner definition, not data)
+
+Re-run byproducts restored after the gate (git checkout): reports/bench.json|md (timestamp only), docs/e2e-result.json (base_url port), docs/screenshots (re-shot).
+Environment note: Chromium needs PLAYWRIGHT_LD_LIBRARY_PATH=<chromium syslibs> (README documents this variable).
+
+New in this run: docs/SUBMISSION_FINAL.md · docs/architecture.svg · docs/architecture.png · docs/VERIFY-20261225.txt
