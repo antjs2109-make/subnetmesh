@@ -5,7 +5,7 @@
 **Sub-tracks:** Multi-subnet products · Bittensor AI agents · Inference-powered apps
 **Deadline (UTC+8):** **Jan 19, 2027, 11:59 PM → 2027-01-20 00:59 KST** (re-checked 2026-12-24; official dates extended from Jan 12 to Jan 19)
 **Checkpoint #2 — Working Prototype:** Dec 13 16:00 – **Dec 25 15:59 UTC = 2026-12-26 00:59 KST** · **Awards announcement:** Jan 23 15:59 UTC = 2027-01-24 00:59 KST · **Participants:** 727+ (2026-12-24)
-**Repository:** `work/bittensor-subnet-agent/` (this folder is the repository root)
+**Repository:** <https://github.com/antjs2109-make/subnetmesh> (public, MIT; this folder `work/bittensor-subnet-agent/` is the repository root)
 **License:** MIT
 
 ---
@@ -189,7 +189,7 @@ Command: `python3 -m subnetmesh bench --seeds 15` → 15 seeds × 4 tasks = **60
 ## 8. Submission Checklist
 
 - [x] Project overview & track selection (this document, §1)
-- [x] Open-source repository with setup instructions — README top-3 commands + §5 (public GitHub push pending owner approval)
+- [x] Open-source repository with setup instructions — README top-3 commands + §5 (public: https://github.com/antjs2109-make/subnetmesh, pushed 2026-12-28)
 - [x] Functional prototype / PoC — CLI, REST API, web console, 108 tests, E2E PASS
 - [x] Technical documentation — README.md, this file, reports/bench.md, docs/e2e-result.json
 - [x] Testnet deployment — **not required for Track 3** (Track 1 only)
@@ -199,7 +199,7 @@ Command: `python3 -m subnetmesh bench --seeds 15` → 15 seeds × 4 tasks = **60
 - [ ] HackQuest account / team registration & final submission form — owner action (account, GitHub link, video link)
 - [x] No secrets, credentials, wallets or personal data in the repository (scan: 0 findings)
 
-**Owner-side remaining actions:** (1) create public GitHub repo and push this folder; (2) record the demo video per §6; (3) paste §1/§7 summary and links into the HackQuest submission form before **2027-01-20 00:59 KST** (internal target 2027-01-18). Track 3 judging includes a bonus of up to +10 for meaningful integration of 5+ distinct subnets (SubnetMesh integrates 8).
+**Owner-side remaining actions:** (1) ~~create public GitHub repo and push this folder~~ done 2026-12-28 — https://github.com/antjs2109-make/subnetmesh; (2) record the demo video per §6; (3) paste §1/§7 summary and links into the HackQuest submission form before **2027-01-20 00:59 KST** (internal target 2027-01-18). Track 3 judging includes a bonus of up to +10 for meaningful integration of 5+ distinct subnets (SubnetMesh integrates 8).
 
 ---
 

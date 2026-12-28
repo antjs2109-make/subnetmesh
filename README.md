@@ -172,6 +172,6 @@ bittensor-subnet-agent/
 
 - SubnetMesh는 해커톤 기간(2026-12)에 새 저장소로 작성됐다. 이전 해커톤 수상작 코드나 외부 프로젝트 코드를 포함하지 않는다. 같은 기간 탐색한 별도 도구(서브넷 메커니즘 감사 CLI `taoscope`)는 이 저장소와 무관하며 코드를 재사용하지 않았다.
 - AI 도구: 구현·문서·테스트 작성에 AI 어시스턴트를 사용했다.
-- 라이선스: MIT (`LICENSE`). GitHub 공개 푸시·HackQuest 제출·데모 영상 녹화는 저장소 소유자 승인 후 진행한다.
+- 라이선스: MIT (`LICENSE`). 공개 저장소: <https://github.com/antjs2109-make/subnetmesh> (2026-12-28 공개). 데모 영상 녹화와 HackQuest 제출은 마감 2027-01-20 00:59 KST 전에 진행한다.
 
 제출용 영문 문서는 [`docs/SUBMISSION.md`](docs/SUBMISSION.md), 상세 벤치마크 표는 [`reports/bench.md`](reports/bench.md)를 참고.
