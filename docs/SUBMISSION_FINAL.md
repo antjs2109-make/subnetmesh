@@ -8,7 +8,7 @@
 > **상금 풀:** **$17,000** — Build a Subnet $11,000 · Developer Tools & Infrastructure $3,000 · **Build with Subnets $3,000 (1위 $1,500 · 2위 $1,000 · 커뮤니티상 5×$100)**
 > **공식 재확인:** 2026-12-25 06:10 KST (로그아웃 열람) — 일정 **27 Nov – 19 Jan 2027 (UTC+8)** · 참가 **800+** · 등록 마감 카운트다운 25일 · 상금·트랙·심사·자격 변동 없음 · "Registration 25 days left"
 > **로컬 정본:** `work/bittensor-subnet-agent/` — **SubnetMesh v1.0.0** (MIT · 오프라인 · FastAPI + CLI + 웹 콘솔)
-> **이 문서의 상태:** 제출 직전 복붙용 최종본 (2026-12-25 06:2x KST) · **이 작업에서 로그인·등록·제출·원격 push·계정 생성 0건**
+> **이 문서의 상태:** 제출 직전 복붙용 최종본 (2026-12-25 06:2x KST) · **2026-12-28 공개 GitHub 저장소 push 완료: <https://github.com/antjs2109-make/subnetmesh>** · HackQuest 로그인·등록·제출·X 게시 0건
 
 ---
 
@@ -16,13 +16,13 @@
 
 | # | 할 일 | 누가 | 걸리는 시간 |
 |---|---|---|---|
-| 1 | `work/bittensor-subnet-agent/`를 공개 GitHub 저장소로 push → URL 확보 | 문규님 (공개는 문규님 이름으로 남음) | 5분 |
+| 1 | ~~공개 GitHub 저장소로 push → URL 확보~~ ✅ **완료 (2026-12-28)** — <https://github.com/antjs2109-make/subnetmesh> (public · MIT) | 문규님 계정으로 push 완료 | — |
 | 2 | **데모 영상 ~2:30 녹화** — `docs/SUBMISSION.md` §6 큐시트 · `python3 -m subnetmesh serve --port 8000` · 스크린샷 7장 사용 | 문규님 | 20분 |
 | 3 | HackQuest 가입/로그인 → 대회 Register(팀 이름·팀원 1~5) | 문규님 | 10분 |
 | 4 | 제출 폼에 §2 복붙 블록 입력 — 개요·트랙 3·repo·영상·짧은 피치·pre-existing 공개 | 문규님 | 10분 |
 | 5 | 제출 완료 확인 (마감 `2027-01-20 00:59 KST`) · 수상 시 KYC + USDC 지갑 주소 | 문규님 | — |
 
-**남은 토큰 (미채워진 상태로 제출 금지):** `⟨HACKQUEST_ACCOUNT⟩` · `⟨GITHUB_REPO_URL⟩` · `⟨DEMO_VIDEO_URL⟩` · `⟨TEAM_MEMBERS⟩` · `⟨WALLET_ADDRESS⟩`(수상 시)
+**남은 토큰 (미채워진 상태로 제출 금지):** `⟨HACKQUEST_ACCOUNT⟩` · `⟨DEMO_VIDEO_URL⟩` · `⟨TEAM_MEMBERS⟩` · `⟨WALLET_ADDRESS⟩`(수상 시) · ~~`⟨GITHUB_REPO_URL⟩`~~ → `https://github.com/antjs2109-make/subnetmesh` (2026-12-28 치환 완료)
 
 ---
 
@@ -73,13 +73,13 @@ Measured (offline deterministic simulator, 15 seeds × 4 tasks = 60 runs per pol
 
 Disclosure: this prototype is 100% offline — subnet capability priors, latency, cost and miner reliability are pattern-modeled from public subnet directory descriptions (Dec 2026), not measured from live metagraphs. LiveHttpAdapter implements a generic POST {base_url}/invoke JSON contract and is disabled unless explicitly enabled.
 
-Repository: ⟨GITHUB_REPO_URL⟩  ·  License: MIT
+Repository: https://github.com/antjs2109-make/subnetmesh  ·  License: MIT
 ```
 
 ### GitHub Repository
 
 ```
-⟨GITHUB_REPO_URL⟩
+https://github.com/antjs2109-make/subnetmesh
 ```
 
 ### Demo Video / live walkthrough
@@ -128,7 +128,7 @@ KYC: ⟨LEGAL_NAME⟩   ·   USDC wallet address: ⟨WALLET_ADDRESS⟩   ← 수
 
 ## 3. 제출 직전 체크리스트
 
-- [ ] `⟨HACKQUEST_ACCOUNT⟩`·`⟨GITHUB_REPO_URL⟩`·`⟨DEMO_VIDEO_URL⟩`·`⟨TEAM_MEMBERS⟩` 토큰이 모두 실제 값으로 치환됐는가
+- [x] `⟨GITHUB_REPO_URL⟩` → `https://github.com/antjs2109-make/subnetmesh` 치환 완료 (2026-12-28) · 남은 토큰: `⟨HACKQUEST_ACCOUNT⟩`·`⟨DEMO_VIDEO_URL⟩`·`⟨TEAM_MEMBERS⟩`
 - [ ] 공개 저장소에 **시크릿·지갑·개인정보 0건** (`python3 scripts/scan_secrets.py` → 0 findings; `.env.example`만 있고 `.env` 없음)
 - [ ] 공개 저장소에 `README.md` · `LICENSE`(MIT) · `docs/` · `reports/bench.md` · `docs/screenshots/`(7장) · `tests/` · `pyproject.toml` 포함
 - [ ] `docs/SUBMISSION_FINAL.md` · `docs/VERIFY-20261225.txt`는 제출용 내부 메모 — 공개해도 무방하나 원치 않으면 push 전에 제외
@@ -138,16 +138,15 @@ KYC: ⟨LEGAL_NAME⟩   ·   USDC wallet address: ⟨WALLET_ADDRESS⟩   ← 수
 - [ ] 제출 마감 **2027-01-20 00:59 KST** 전 제출 · 제출 완료 화면 캡처
 - [ ] 수상 시 KYC + USDC 지갑 주소 준비
 
-### 공개 저장소 명령 예시 (아직 실행하지 않음 — 원격 push 금지)
+### 공개 저장소 (실행 완료 2026-12-28)
 
 ```bash
 cd work/bittensor-subnet-agent
-git status --short                    # clean 확인
-git remote add origin https://github.com/antjs2109-make/<저장소이름>.git
+git remote add origin https://github.com/antjs2109-make/subnetmesh.git
 git push -u origin main
 ```
 
-> 기존 로컬 git 이력은 이미 있음 (HEAD `46c575f` + 이 문서 커밋). 원격은 아직 없음.
+> 공개 저장소: <https://github.com/antjs2109-make/subnetmesh> (public · owner `antjs2109-make`) · 로컬 git 이력 `46c575f` + docs 커밋 `0e8b1f9` + 이 문서 갱신 커밋.
 
 ---
 
